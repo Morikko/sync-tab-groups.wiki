@@ -21,6 +21,15 @@
 - The goal is to provide me a method to reproduce the bug in any case (Example: Be on a group without pinned tabs and switch to a group with pinned tabs and the order is wrong)
 - If you or I can't reproduce it with certainty, the bug will be hard to solve.
 
+## If you want to test how to reproduce it
+1. Be sure to be able to use back up and export groups well
+2. Use another profile to not disturb your main profile:
+ - Chrome: https://support.google.com/chrome/answer/2364824?co=GENIE.Platform%3DDesktop
+ - Firefox: https://support.mozilla.org/en-US/kb/profile-manager-create-and-remove-firefox-profiles
+3. Export your groups from the main profile / Import them in the new profile to have a Sync Tab Groups already set up
+4. Options have to be set again
+
+
 # Provide me some the log information
 
 The extension is logging error or strange behavior so that I can know they happened.
