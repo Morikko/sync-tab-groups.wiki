@@ -7,8 +7,6 @@
 # Tell me a bit about your system:
  - Operating system: Windows, Mac, Linux
  - Browser & version: Chrome v64, Firefox v59
- - About the extension version: v0.6.4
- - About the extension preferences: all the setting tab (New Window, Pinned tabs, Opening tabs, Private Window, Remove empty groups)
 
 # Explain me the bug
 
@@ -33,8 +31,17 @@
 # Provide me some the log information
 
 The extension is logging error or strange behavior so that I can know they happened.
+## v0.6.8 and above
 
-## How
+1. Go to Extension Preferences
+2. Select Setting tab (the leftest one)
+3. Scroll the page down
+4. Click on down
+  - Note: The checkbox `Enable the extension to log errors` should be checked
+5. Save the file somewhere on your computer
+6. Send it to me attached to an email (synctabgroups@gmail.com)
+
+## v0.6.7 and below
 
 ### Firefox
 1. Go to `about:debugging`
