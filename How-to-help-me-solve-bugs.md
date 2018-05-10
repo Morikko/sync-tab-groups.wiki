@@ -36,7 +36,7 @@ The extension is logging error or strange behavior so that I can know they happe
 1. Go to Extension Preferences
 2. Select Setting tab (the leftest one)
 3. Scroll the page down
-4. Click on down
+4. Click on "Download Error log"
   - Note: The checkbox `Enable the extension to log errors` should be checked
 5. Save the file somewhere on your computer
 6. Send it to me attached to an email (synctabgroups@gmail.com)
