@@ -1,3 +1,10 @@
+## Experimental 
+All the features related to the hidden tabs are experimental. Note that the features might not work as you expect, take your precaution. The hiding support is only provided by Firefox as an experimental feature. You need to activate the hiding functionality in the Firefox settings. For any issue, [please report here](https://github.com/Morikko/sync-tab-groups/issues/64).
+
+Thus, you might meet issues while using it:
+ - Use it only if you know how to back up your groups
+ - Be prepared that hidden tabs could be closed, and thus never shown again (form data would be lost)
+
 ## How to Activate
 It is only supported in Firefox and is disabled by default. To enable it, visit `about:config` and set `extensions.webextensions.tabhide.enabled` to true
 
